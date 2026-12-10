@@ -1,2 +1,1 @@
-# aether-flow
-Aether Flow — 3D generative visualization of adaptive fluid dynamics and atmospheric intelligence systems.
+# Aether Flow\n\nGenerative 3D visualization of adaptive fluid dynamics and atmospheric intelligence.\n\n**Tech:** Three.js · Interactive particle flow\n\nVadym Rogynskyi · 2026
